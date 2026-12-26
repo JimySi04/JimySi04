@@ -4,7 +4,7 @@
 
 📍 **Medellín, Antioquia, Colombia**  
 🎓 Estudiante de **Ingeniería de Software y Datos** (IU Digital de Antioquia) · **Técnico en Asistente de Programación de las TIC** (Comfenalco Antioquia)  
-📫 Contacto: [jimysierra20024@gmail.com](mailto:jimysierra20024@gmail.com)
+📫 Contacto: [jimysierra20024@gmail.com](mailto:jimysierra20024@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jimy-sierra204/)
 
 ---
 
