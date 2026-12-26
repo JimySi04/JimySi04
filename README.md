@@ -49,8 +49,8 @@ Simulador interactivo de navegación autónoma en almacenes 2D con implementaci�
 
 | Área | Tecnologías y herramientas |
 | :--- | :--- |
-| **Backend** | Python · FastAPI · Java (POO, SOLID, JDBC, bases de Spring Boot) · REST APIs |
+| **Backend** | Python · FastAPI · Flask · Java (POO, SOLID, JDBC, bases de Spring Boot) · REST APIs |
 | **Frontend** | TypeScript · React · JavaScript · HTML5 · CSS3 · Vite · Streamlit · Plotly |
-| **Bases de datos** | PostgreSQL · MySQL · MariaDB · Oracle · SQL (modelado, migraciones, consultas, backups) |
+| **Bases de datos** | PostgreSQL · MySQL · MariaDB · Oracle · MongoDB · SQL (modelado, migraciones, consultas, backups) |
 | **Cloud, Linux & DevOps** | Linux (Ubuntu/CentOS, systemd) · Docker · Nginx · Traefik · Google Cloud Platform (Compute Engine, Cloud SQL) · AWS (logs, colas y microservicios) |
 | **Testing & Calidad** | Pytest · JUnit 5 · Vitest · Maven · Git & GitHub · GitHub Actions · Postman · QA funcional |
